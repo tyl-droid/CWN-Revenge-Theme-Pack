@@ -1,0 +1,83 @@
+/**
+ * @name CWN CryptSec
+ * @description Cyber Watch Network themed Revenge/Discord mobile theme.
+ * @author Orion / Nexi
+ * @version 1.0.0
+*/
+
+:root {
+  --cwn-bg: #020611;
+  --cwn-panel: #071120;
+  --cwn-card: #0b182b;
+  --cwn-cyan: #ff365f;
+  --cwn-blue: #7a4dff;
+  --cwn-green: #00ff9c;
+  --cwn-red: #ff365f;
+  --cwn-text: #e8f8ff;
+}
+
+/* Background */
+.appMount__51fd7,
+.bg__960e4,
+.chat_f75fb0,
+.container__2637a,
+.sidebar_c48ade {
+  background: radial-gradient(circle at top, #0a1b33 0%, var(--cwn-bg) 45%) !important;
+}
+
+/* Panels */
+.panels_c48ade,
+.container__37e49,
+.members_c8ffbb,
+.channelTextArea_f75fb0,
+.scrollableContainer__74017 {
+  background: rgba(7, 17, 32, 0.95) !important;
+  border: 1px solid rgba(0, 217, 255, 0.25) !important;
+  box-shadow: 0 0 16px rgba(0, 217, 255, 0.12) !important;
+}
+
+/* Text */
+body,
+.markup__75297,
+.name__2ea32,
+.title_f75fb0 {
+  color: var(--cwn-text) !important;
+}
+
+/* Selected channels */
+.selected__91a9d,
+.modeSelected__2ea32,
+.interactiveSelected__972a0 {
+  background: linear-gradient(90deg, rgba(0,217,255,0.22), rgba(41,121,255,0.18)) !important;
+  border-left: 3px solid var(--cwn-cyan) !important;
+}
+
+/* Mentions */
+.mentioned__5126c {
+  background: rgba(0,255,156,0.12) !important;
+  border-left: 3px solid var(--cwn-green) !important;
+}
+
+/* Buttons */
+.button__201d5 {
+  background: linear-gradient(135deg, var(--cwn-cyan), var(--cwn-blue)) !important;
+  color: #020611 !important;
+  font-weight: 800 !important;
+}
+
+/* User popouts */
+.userPopoutOuter_c69a7b,
+.root_fccfdf {
+  background: #06101d !important;
+  border: 1px solid var(--cwn-cyan) !important;
+  box-shadow: 0 0 24px rgba(0,217,255,0.28) !important;
+}
+
+/* CWN branding */
+.wordmarkWindows__421ed::after {
+  content: "CWN SENTINEL";
+  color: var(--cwn-cyan);
+  font-weight: 900;
+  margin-left: 12px;
+  text-shadow: 0 0 8px var(--cwn-cyan);
+}
