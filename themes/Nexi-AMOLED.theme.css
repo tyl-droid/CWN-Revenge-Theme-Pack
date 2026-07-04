@@ -1,0 +1,19 @@
+/**
+ * @name Nexi AMOLED
+ * @description True black Nexi purple neon theme.
+ * @author Orion / Nexi
+ * @version 1.0.0
+*/
+
+@import url("https://raw.githubusercontent.com/tyl-droid/CWN-Revenge-Theme-Pack/main/themes/CWN-Sentinel.theme.css");
+
+:root {
+  --bg: #000000;
+  --panel: #050008;
+  --card: #0b0014;
+  --primary: #a855ff;
+  --secondary: #00d9ff;
+  --success: #00ff9c;
+  --danger: #ff365f;
+  --text: #ffffff;
+}

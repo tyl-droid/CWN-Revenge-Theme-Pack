@@ -1,0 +1,19 @@
+/**
+ * @name DSA Shield
+ * @description DSA alliance shield theme.
+ * @author Orion / Nexi
+ * @version 1.0.0
+*/
+
+@import url("https://raw.githubusercontent.com/tyl-droid/CWN-Revenge-Theme-Pack/main/themes/CWN-Sentinel.theme.css");
+
+:root {
+  --bg: #03070d;
+  --panel: #09121f;
+  --card: #101d30;
+  --primary: #4cc9f0;
+  --secondary: #4361ee;
+  --success: #80ffdb;
+  --danger: #ff4d6d;
+  --text: #eef8ff;
+}

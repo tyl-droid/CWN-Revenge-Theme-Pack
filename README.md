@@ -1,14 +1,21 @@
 # CWN Revenge Theme Pack
 
-Themes for Revenge / Discord mobile.
+A CWN / Nexi themed Revenge theme collection for Discord mobile.
 
 ## Main Theme
-CWN Sentinel — dark cyber-security blue/cyan theme.
+**CWN Sentinel** is the recommended default theme.
 
 ## Themes
 - CWN Sentinel
 - CWN Blackout
 - CWN CryptSec
+- CWN Terminal
+- Nexi Neon
+- Nexi AMOLED
+- Relay Blue
+- DSA Shield
 
-## Install URL format
-https://raw.githubusercontent.com/YOUR_USERNAME/CWN-Revenge-Theme-Pack/main/CWN-Sentinel.theme.css
+## Install
+Use a raw GitHub URL:
+
+https://raw.githubusercontent.com/tyl-droid/CWN-Revenge-Theme-Pack/main/themes/CWN-Sentinel.theme.css

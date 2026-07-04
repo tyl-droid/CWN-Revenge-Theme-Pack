@@ -1,0 +1,19 @@
+/**
+ * @name CWN Terminal
+ * @description Green terminal hacker-style CWN theme.
+ * @author Orion / Nexi
+ * @version 1.0.0
+*/
+
+@import url("https://raw.githubusercontent.com/tyl-droid/CWN-Revenge-Theme-Pack/main/themes/CWN-Sentinel.theme.css");
+
+:root {
+  --bg: #000804;
+  --panel: #00140a;
+  --card: #002011;
+  --primary: #00ff9c;
+  --secondary: #00d9ff;
+  --success: #00ff9c;
+  --danger: #ff365f;
+  --text: #d7ffe9;
+}

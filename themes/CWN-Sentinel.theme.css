@@ -1,0 +1,67 @@
+/**
+ * @name CWN Sentinel
+ * @description Main CWN blue/cyan security theme.
+ * @author Orion / Nexi
+ * @version 1.0.0
+*/
+
+:root {
+  --bg: #020611;
+  --panel: #071120;
+  --card: #0b182b;
+  --primary: #00d9ff;
+  --secondary: #2979ff;
+  --success: #00ff9c;
+  --danger: #ff365f;
+  --text: #e8f8ff;
+}
+
+.appMount__51fd7,
+.bg__960e4,
+.chat_f75fb0,
+.container__2637a,
+.sidebar_c48ade {
+  background: radial-gradient(circle at top, #0a1b33 0%, var(--bg) 55%) !important;
+}
+
+.panels_c48ade,
+.container__37e49,
+.members_c8ffbb,
+.channelTextArea_f75fb0,
+.scrollableContainer__74017 {
+  background: rgba(7, 17, 32, 0.96) !important;
+  border: 1px solid rgba(0,217,255,0.28) !important;
+  box-shadow: 0 0 18px rgba(0,217,255,0.14) !important;
+}
+
+body,
+.markup__75297,
+.name__2ea32,
+.title_f75fb0 {
+  color: var(--text) !important;
+}
+
+.selected__91a9d,
+.modeSelected__2ea32,
+.interactiveSelected__972a0 {
+  background: linear-gradient(90deg, rgba(0,217,255,0.24), rgba(41,121,255,0.18)) !important;
+  border-left: 3px solid var(--primary) !important;
+}
+
+.mentioned__5126c {
+  background: rgba(0,255,156,0.12) !important;
+  border-left: 3px solid var(--success) !important;
+}
+
+.button__201d5 {
+  background: linear-gradient(135deg, var(--primary), var(--secondary)) !important;
+  color: #020611 !important;
+  font-weight: 800 !important;
+}
+
+.userPopoutOuter_c69a7b,
+.root_fccfdf {
+  background: #06101d !important;
+  border: 1px solid var(--primary) !important;
+  box-shadow: 0 0 24px rgba(0,217,255,0.28) !important;
+}

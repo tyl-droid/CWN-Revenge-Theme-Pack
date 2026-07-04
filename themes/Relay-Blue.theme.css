@@ -1,0 +1,19 @@
+/**
+ * @name Relay Blue
+ * @description Relay revival blue theme.
+ * @author Orion / Nexi
+ * @version 1.0.0
+*/
+
+@import url("https://raw.githubusercontent.com/tyl-droid/CWN-Revenge-Theme-Pack/main/themes/CWN-Sentinel.theme.css");
+
+:root {
+  --bg: #020816;
+  --panel: #06172f;
+  --card: #0a2147;
+  --primary: #3aa7ff;
+  --secondary: #00eaff;
+  --success: #00ff9c;
+  --danger: #ff365f;
+  --text: #eaf6ff;
+}

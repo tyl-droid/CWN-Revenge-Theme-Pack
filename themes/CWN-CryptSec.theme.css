@@ -1,0 +1,19 @@
+/**
+ * @name CWN CryptSec
+ * @description Red and purple security theme.
+ * @author Orion / Nexi
+ * @version 1.0.0
+*/
+
+@import url("https://raw.githubusercontent.com/tyl-droid/CWN-Revenge-Theme-Pack/main/themes/CWN-Sentinel.theme.css");
+
+:root {
+  --bg: #080006;
+  --panel: #16000f;
+  --card: #220015;
+  --primary: #ff365f;
+  --secondary: #7a4dff;
+  --success: #00ff9c;
+  --danger: #ff003c;
+  --text: #ffeaf0;
+}
