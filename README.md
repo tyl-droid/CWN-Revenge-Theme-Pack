@@ -19,3 +19,11 @@ A CWN / Nexi themed Revenge theme collection for Discord mobile.
 Use a raw GitHub URL:
 
 https://raw.githubusercontent.com/tyl-droid/CWN-Revenge-Theme-Pack/main/themes/CWN-Sentinel.theme.css
+
+## Recommended Setup
+
+Use **CWN Sentinel** for the cleanest CWN look.
+
+## Credits
+
+Created by Orion / Nexi for CWN.
